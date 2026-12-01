@@ -1,0 +1,29 @@
+# Build output and caches
+**/build/
+**/target/
+**/.gradle/
+**/.kotlin/
+
+# Editor and machine settings
+**/.idea/
+**/.vscode/
+*.iml
+**/local.properties
+.DS_Store
+Thumbs.db
+
+# Local credentials and signing files
+.env
+.env.*
+!.env.example
+**/application-local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Runtime files
+*.log
+*.hprof
+*.apk
+*.aab

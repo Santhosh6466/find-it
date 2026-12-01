@@ -1,0 +1,27 @@
+package com.example.project.navigation
+
+object ScreenRoutes {
+    const val SPLASH = "splash"
+    const val LOGIN = "login"
+    const val REGISTER = "register"
+    const val OTP = "otp"
+    const val FORGOT_PASSWORD = "forgot_password"
+    const val HOME = "home"
+    const val ITEMS = "items"
+    const val CREATE_REPORT = "create_report"
+    const val REPORT_DETAILS = "report_details"
+    const val CLAIM = "claim"
+    const val NEARBY = "nearby"
+    const val CHAT = "chat"
+    const val INDIVIDUAL_CHAT = "individual_chat"
+    const val NOTIFICATIONS = "notifications"
+    const val HISTORY = "history"
+    const val MY_REPORTS = "my_reports"
+    const val MY_CLAIMS = "my_claims"
+    const val SAVED_ITEMS = "saved_items"
+    const val PROFILE = "profile"
+    const val EDIT_PROFILE = "edit_profile"
+    const val CHANGE_PASSWORD = "change_password"
+    const val SUPPORT = "support"
+    const val ADMIN_DASHBOARD = "admin_dashboard"
+}

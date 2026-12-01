@@ -1,0 +1,6 @@
+# Copy to application-local.properties and fill in your own values.
+# Run the backend from this directory so it can load the local file.
+spring.mail.username=your-email@example.com
+spring.mail.password=your-smtp-app-password
+# Replace with a randomly generated secret of at least 64 ASCII characters.
+jwt.secret=REPLACE_WITH_YOUR_OWN_RANDOM_SECRET
